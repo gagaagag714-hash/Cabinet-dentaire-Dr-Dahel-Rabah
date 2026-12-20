@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabinet Dentaire Dr Dahel Rabah | Implantologie — Bab Ezzouar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'serif'],
+          },
+          colors: {
+            deep: {
+              950: '#07141B',
+              900: '#0B1E28',
+              800: '#122E3D',
+              700: '#1C4257',
+            },
+            cream: '#F5F2EC',
+            sand: '#E8E3D9',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #07141B;
+      color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .glass-dark {
+      background: rgba(7, 20, 27, 0.58);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .pill-btn {
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .pill-btn:hover .pill-arrow {
+      transform: translateX(3px);
+    }
+    .pill-arrow {
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased p-2 sm:p-4 lg:p-5 space-y-4 sm:space-y-5">
+
+  <!-- ===================================================================== -->
+  <!-- 01. SECTION HERO                                                      -->
+  <!-- ===================================================================== -->
+  <section id="hero" class="relative min-h-[92vh] rounded-[28px] sm:rounded-[36px] overflow-hidden border border-white/10 shadow-2xl flex flex-col justify-between">
+    <img
+      src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1920&q=85"
+      alt="Sourire radieux"
+      class="absolute inset-0 w-full h-full object-cover object-center"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-deep-950/95 via-deep-900/65 to-deep-950/25"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-deep-950/90 via-transparent to-deep-950/50"></div>
+
+    <!-- Header -->
+    <header class="relative z-20 flex items-center justify-between px-5 sm:px-10 py-5 sm:py-7">
+      <a href="#hero" class="flex flex-col">
+        <span class="font-serif text-2xl sm:text-3xl font-bold tracking-wider text-white leading-none">DR. DAHEL RABAH</span>
+        <span class="text-[10px] tracking-[0.26em] text-white/75 mt-1 uppercase">Cabinet Dentaire & Implantologie</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-white/85">
+        <a href="#traitements" class="hover:text-white transition">Traitements</a>
+        <a href="#clinique" class="hover:text-white transition">Le cabinet</a>
+        <a href="#contact" class="hover:text-white transition">Horaires & Accès</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:0541299474" class="pill-btn hidden sm:inline-flex items-center gap-3 bg-cream text-deep-950 pr-1.5 pl-5 py-1.5 rounded-full text-xs font-extrabold shadow-lg hover:bg-white">
+          <span>Prendre rendez-vous</span>
+          <span class="pill-arrow w-8 h-8 rounded-full bg-deep-900 text-white flex items-center justify-center">
+            <i class="ph-bold ph-arrow-right text-sm"></i>
+          </span>
+        </a>
+        <button onclick="document.getElementById('mobileNav').classList.toggle('hidden')" class="lg:hidden w-10 h-10 rounded-full glass-card flex items-center justify-center text-white">
+          <i class="ph-bold ph-list text-xl"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <div id="mobileNav" class="hidden lg:hidden relative z-30 mx-5 mb-2 rounded-2xl glass-dark p-4 space-y-2 text-sm font-bold">
+      <a href="#traitements" onclick="document.getElementById('mobileNav').classList.add('hidden')" class="block py-2 px-3 rounded-xl hover:bg-white/10">Nos traitements</a>
+      <a href="#clinique" onclick="document.getElementById('mobileNav').classList.add('hidden')" class="block py-2 px-3 rounded-xl hover:bg-white/10">Le cabinet</a>
+      <a href="#contact" onclick="document.getElementById('mobileNav').classList.add('hidden')" class="block py-2 px-3 rounded-xl hover:bg-white/10">Horaires & Adresse</a>
+      <a href="tel:0541299474" class="block py-2 px-3 rounded-xl bg-cream text-deep-950 text-center">Appeler : 0541 29 94 74</a>
+    </div>
+
+    <!-- Contenu central -->
+    <div class="relative z-20 px-5 sm:px-10 lg:px-14 my-auto py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="flex items-center gap-3 text-[11px] font-bold tracking-widest text-white/75 uppercase">
+          <span class="text-white font-black">01</span>
+          <span class="w-10 h-px bg-white/40"></span>
+          <span>Esthétique • Implantologie • Prévention</span>
+        </div>
+
+        <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[1.06] text-white">
+          Plus qu'un <br />
+          <span class="italic text-cream">simple sourire.</span>
+        </h1>
+
+        <p class="text-sm sm:text-base text-white/80 max-w-md leading-relaxed">
+          Soins de précision, implantologie moderne et approche bienveillante au cœur de Bab Ezzouar, pour votre bien-être bucco-dentaire durable.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-3">
+          <a href="https://wa.me/213541299474" target="_blank" rel="noopener noreferrer" class="pill-btn inline-flex items-center gap-3 bg-cream text-deep-950 pr-1.5 pl-6 py-1.5 rounded-full text-xs sm:text-sm font-extrabold shadow-xl hover:bg-white">
+            <span>Réserver sur WhatsApp</span>
+            <span class="pill-arrow w-9 h-9 rounded-full bg-deep-900 text-white flex items-center justify-center">
+              <i class="ph-bold ph-arrow-right text-base"></i>
+            </span>
+          </a>
+          <a href="#clinique" class="text-xs sm:text-sm font-bold text-white/90 hover:text-white border-b border-white/40 pb-1 transition">
+            Découvrir le cabinet
+          </a>
+        </div>
+      </div>
+
+      <!-- Carte circulaire flottante -->
+      <div class="hidden lg:flex lg:col-span-5 justify-end">
+        <a href="#traitements" class="glass-card w-56 h-56 rounded-full p-6 flex flex-col items-center justify-center text-center gap-3 hover:scale-105 transition duration-300 group">
+          <p class="font-serif italic text-xl leading-snug text-white">Une approche<br />personnalisée pour<br />chaque sourire.</p>
+          <span class="w-10 h-10 rounded-full border border-white/40 flex items-center justify-center group-hover:bg-cream group-hover:text-deep-950 transition">
+            <i class="ph-bold ph-arrow-right"></i>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bas du Hero -->
+    <div class="relative z-20 px-5 sm:px-10 lg:px-14 pb-6 sm:pb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+      <div class="flex items-center gap-5 text-xs font-bold">
+        <a href="#hero" class="text-white border-b-2 border-cream pb-1">01</a>
+        <a href="#traitements" class="text-white/50 hover:text-white transition pb-1">02</a>
+        <a href="#clinique" class="text-white/50 hover:text-white transition pb-1">03</a>
+      </div>
+
+      <a href="https://maps.app.goo.gl/sME51Z1pDpAdM3jw9" target="_blank" rel="noopener noreferrer" class="glass-card p-2 pl-4 rounded-2xl sm:rounded-full flex items-center gap-4 max-w-sm hover:bg-white/15 transition">
+        <div class="text-xs font-bold text-white/95 leading-snug">
+          Cité 1577 AADL, Bât. 4<br /><span class="text-white/65 font-normal">1er étage • Bab Ezzouar 16000</span>
+        </div>
+        <span class="w-10 h-10 rounded-full border border-white/40 flex items-center justify-center shrink-0">
+          <i class="ph-fill ph-map-pin text-base text-cream"></i>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 02. TRAITEMENTS                                                       -->
+  <!-- ===================================================================== -->
+  <section id="traitements" class="relative rounded-[28px] sm:rounded-[36px] bg-gradient-to-br from-white via-cream to-sand/80 text-deep-950 p-6 sm:p-10 lg:p-14 shadow-2xl overflow-hidden">
+    <div class="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-deep-900/5 blur-3xl pointer-events-none"></div>
+
+    <div class="relative z-10 flex items-center justify-between mb-8 sm:mb-10">
+      <div class="flex items-center gap-3 text-[11px] font-bold tracking-widest text-deep-900/60 uppercase">
+        <span class="text-deep-950 font-black">02</span>
+        <span class="w-10 h-px bg-deep-900/25"></span>
+        <span>Traitements sur mesure</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-2">
+        <a href="#hero" class="w-10 h-10 rounded-full border border-deep-900/15 bg-white/80 hover:bg-deep-900 hover:text-white flex items-center justify-center transition">
+          <i class="ph-bold ph-arrow-up"></i>
+        </a>
+        <a href="#clinique" class="w-10 h-10 rounded-full border border-deep-900/15 bg-white/80 hover:bg-deep-900 hover:text-white flex items-center justify-center transition">
+          <i class="ph-bold ph-arrow-down"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-4 space-y-5 lg:pr-4">
+        <h2 class="font-serif text-4xl sm:text-5xl font-semibold leading-tight text-deep-950">
+          Des solutions <br />
+          <span class="italic text-deep-700">pour chaque besoin.</span>
+        </h2>
+        <p class="text-sm text-deep-900/70 leading-relaxed">
+          De la prévention à l'implantologie avancée, un parcours personnalisé pour préserver la santé et l'harmonie de votre sourire.
+        </p>
+        <div class="pt-2">
+          <a href="tel:0541299474" class="pill-btn inline-flex items-center gap-3 bg-deep-900 text-white pr-1.5 pl-6 py-1.5 rounded-full text-xs font-extrabold shadow-lg hover:bg-deep-800">
+            <span>Prendre rendez-vous</span>
+            <span class="pill-arrow w-8 h-8 rounded-full bg-cream text-deep-950 flex items-center justify-center">
+              <i class="ph-bold ph-arrow-right text-sm"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
+        <!-- Carte 1 -->
+        <article class="bg-white/85 backdrop-blur rounded-3xl p-3 border border-deep-900/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-36 rounded-2xl overflow-hidden mb-4">
+              <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80" alt="Esthétique dentaire" class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-xs font-black tracking-wider uppercase text-deep-950 mb-2">Esthétique Dentaire</h3>
+            <ul class="text-xs text-deep-900/70 space-y-1 leading-relaxed">
+              <li>Blanchiment professionnel</li>
+              <li>Facettes & composites</li>
+              <li>Harmonisation du sourire</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/213541299474" target="_blank" rel="noopener noreferrer" class="mt-4 w-9 h-9 rounded-full bg-deep-900 text-white flex items-center justify-center hover:bg-deep-700 transition">
+            <i class="ph-bold ph-arrow-right text-sm"></i>
+          </a>
+        </article>
+
+        <!-- Carte 2 -->
+        <article class="bg-white/85 backdrop-blur rounded-3xl p-3 border border-deep-900/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-36 rounded-2xl overflow-hidden mb-4">
+              <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=600&q=80" alt="Implantologie" class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-xs font-black tracking-wider uppercase text-deep-950 mb-2">Implantologie</h3>
+            <ul class="text-xs text-deep-900/70 space-y-1 leading-relaxed">
+              <li>Implants unitaires</li>
+              <li>Prothèses sur implants</li>
+              <li>Réhabilitation complète</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/213541299474" target="_blank" rel="noopener noreferrer" class="mt-4 w-9 h-9 rounded-full bg-deep-900 text-white flex items-center justify-center hover:bg-deep-700 transition">
+            <i class="ph-bold ph-arrow-right text-sm"></i>
+          </a>
+        </article>
+
+        <!-- Carte 3 -->
+        <article class="bg-white/85 backdrop-blur rounded-3xl p-3 border border-deep-900/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-36 rounded-2xl overflow-hidden mb-4">
+              <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=600&q=80" alt="Orthodontie" class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-xs font-black tracking-wider uppercase text-deep-950 mb-2">Soins & Prothèses</h3>
+            <ul class="text-xs text-deep-900/70 space-y-1 leading-relaxed">
+              <li>Couronnes céramiques</li>
+              <li>Soins conservateurs</li>
+              <li>Traitement endodontique</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/213541299474" target="_blank" rel="noopener noreferrer" class="mt-4 w-9 h-9 rounded-full bg-deep-900 text-white flex items-center justify-center hover:bg-deep-700 transition">
+            <i class="ph-bold ph-arrow-right text-sm"></i>
+          </a>
+        </article>
+
+        <!-- Carte 4 -->
+        <article class="bg-white/85 backdrop-blur rounded-3xl p-3 border border-deep-900/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-36 rounded-2xl overflow-hidden mb-4">
+              <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80" alt="Prévention" class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-xs font-black tracking-wider uppercase text-deep-950 mb-2">Prévention</h3>
+            <ul class="text-xs text-deep-900/70 space-y-1 leading-relaxed">
+              <li>Détartrage & polissage</li>
+              <li>Bilans périodiques</li>
+              <li>Hygiène bucco-dentaire</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/213541299474" target="_blank" rel="noopener noreferrer" class="mt-4 w-9 h-9 rounded-full bg-deep-900 text-white flex items-center justify-center hover:bg-deep-700 transition">
+            <i class="ph-bold ph-arrow-right text-sm"></i>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 03. LE CABINET & STATISTIQUES                                         -->
+  <!-- ===================================================================== -->
+  <section id="clinique" class="relative rounded-[28px] sm:rounded-[36px] overflow-hidden border border-white/10 shadow-2xl">
+    <img
+      src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1920&q=85"
+      alt="Intérieur du cabinet"
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-deep-950/95 via-deep-900/75 to-deep-950/35"></div>
+
+    <div class="relative z-10 p-6 sm:p-10 lg:p-14 flex flex-col justify-between min-h-[600px] gap-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-6 space-y-6">
+          <div class="flex items-center gap-3 text-[11px] font-bold tracking-widest text-white/75 uppercase">
+            <span class="text-white font-black">03</span>
+            <span class="w-10 h-px bg-white/40"></span>
+            <span>Le cabinet</span>
+          </div>
+
+          <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight text-white">
+            Une expérience <br />
+            <span class="italic text-cream">de bien-être.</span>
+          </h2>
+
+          <p class="text-sm sm:text-base text-white/80 max-w-md leading-relaxed">
+            Accueil chaleureux, hygiène irréprochable et équipement moderne au 1er étage de la Cité 1577 AADL (bâtiment 4) à Bab Ezzouar.
+          </p>
+
+          <div class="space-y-4 pt-2 max-w-md">
+            <div class="flex items-start gap-4">
+              <span class="w-11 h-11 rounded-full glass-card flex items-center justify-center shrink-0 text-cream">
+                <i class="ph-duotone ph-clock text-xl"></i>
+              </span>
+              <div>
+                <h4 class="font-extrabold text-sm text-white">Horaires d'ouverture</h4>
+                <p class="text-xs text-white/75 mt-0.5">Samedi au jeudi : 09h00 – 18h00 (fermé le vendredi).</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <span class="w-11 h-11 rounded-full glass-card flex items-center justify-center shrink-0 text-cream">
+                <i class="ph-duotone ph-map-pin text-xl"></i>
+              </span>
+              <div>
+                <h4 class="font-extrabold text-sm text-white">Adresse exacte</h4>
+                <p class="text-xs text-white/75 mt-0.5">Cité 1577 AADL, bâtiment 4, 1er étage, Bab Ezzouar 16000.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <span class="w-11 h-11 rounded-full glass-card flex items-center justify-center shrink-0 text-cream">
+                <i class="ph-duotone ph-shield-check text-xl"></i>
+              </span>
+              <div>
+                <h4 class="font-extrabold text-sm text-white">Spécialiste en implantologie</h4>
+                <p class="text-xs text-white/75 mt-0.5">Diagnostics précis et suivi attentif à chaque étape.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hidden lg:flex lg:col-span-6 justify-end pt-10">
+          <div class="glass-card rounded-3xl p-8 max-w-xs text-center space-y-2">
+            <p class="font-serif italic text-3xl text-white leading-snug">« Soin,<br />technologie,<br />confiance. »</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barre de statistiques + Bouton Rendez-vous -->
+      <div id="contact" class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+        <div class="lg:col-span-8 glass-dark rounded-3xl p-6 grid grid-cols-3 gap-4 items-center text-center sm:text-left">
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl font-bold text-white">4,8/5</p>
+            <p class="text-[11px] text-white/70 mt-1">Note Google Maps</p>
+          </div>
+          <div class="border-x border-white/15 px-2">
+            <p class="font-serif text-3xl sm:text-4xl font-bold text-white">34</p>
+            <p class="text-[11px] text-white/70 mt-1">Avis vérifiés</p>
+          </div>
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl font-bold text-white">6j/7</p>
+            <p class="text-[11px] text-white/70 mt-1">Sam – Jeu (9h–18h)</p>
+          </div>
+        </div>
+
+        <a href="tel:0541299474" class="lg:col-span-4 bg-cream hover:bg-white text-deep-950 rounded-3xl p-5 flex items-center justify-between gap-4 shadow-xl transition group">
+          <div class="flex items-center gap-3">
+            <span class="w-11 h-11 rounded-full bg-deep-900/10 flex items-center justify-center shrink-0">
+              <i class="ph-fill ph-phone-call text-2xl text-deep-900"></i>
+            </span>
+            <div>
+              <h4 class="font-black text-sm">Prendre rendez-vous</h4>
+              <p class="text-[11px] text-deep-900/70 font-bold">0541 29 94 74</p>
+            </div>
+          </div>
+          <span class="w-10 h-10 rounded-full bg-deep-900 text-white flex items-center justify-center shrink-0 group-hover:translate-x-1 transition">
+            <i class="ph-bold ph-arrow-right"></i>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-[11px] text-white/50 py-4">
+    © 2026 Cabinet Dentaire Dr Dahel Rabah — Implantologie • Bab Ezzouar, Alger
+  </footer>
+
+</body>
+</html>
